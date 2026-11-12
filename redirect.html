@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting...</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main style="max-width: 640px; margin: 0 auto; padding: 4rem 1.5rem;">
+        <h2>Redirecting...</h2>
+        <p id="redirect-status">Loading paper...</p>
+    </main>
+
+    <script>
+        // Map of paper short names to their PDF paths
+        const paperMap = {
+            'assistant-axis': 'papers-annotated/2026/The%20assistant%20axis:%20situating%20and%20stabilizing%20the%20character%20of%20large%20language%20models.pdf',
+            'dimensions-animal-consciousness': 'papers-annotated/2026/Dimensions%20of%20Animal%20Consciousness%20-%20Birch%20et%20al.pdf',
+            'evaluating-animal-consciousness': 'papers-annotated/2026/Evaluating%20Animal%20Consciousness%20-%20Andrews%20et%20al.pdf',
+            'conscious-ai-biological-naturalism': 'papers-annotated/2026/Conscious%20artificial%20intelligence%20and%20biological%20naturalism%20-%20Seth.pdf',
+            'reliability-computer-use-agents': 'papers-annotated/2026/On%20the%20Reliability%20of%20Computer%20Use%20Agents%20-%20Gonzalez-Pumariega%20et%20al.pdf',
+            'for-profit-ai-safety': 'papers-annotated/2026/The%20For-Profit%20AI%20Safety%20Landscape%20-%20Orlovskiy.pdf',
+            'bitter-lesson': 'papers-annotated/2025/The%20Bitter%20Lesson%20-%20Sutton.pdf',
+            'machines-loving-grace': 'papers-annotated/2025/Machines%20of%20Loving%20Grace%20-%20Amodei.pdf',
+            'no-fire-alarm-agi': 'papers-annotated/2025/There%27s%20No%20Fire%20Alarm%20for%20Artificial%20General%20Intelligence%20-%20Yudkowsky.pdf'
+        };
+
+        // Get the paper parameter from URL
+        const params = new URLSearchParams(window.location.search);
+        const paperKey = params.get('paper');
+
+        const status = document.getElementById('redirect-status');
+
+        if (paperKey && paperMap[paperKey]) {
+            status.textContent = 'Opening PDF...';
+            window.location.href = paperMap[paperKey];
+        } else {
+            status.textContent = 'Invalid paper link.';
+            status.style.color = 'var(--color-muted)';
+        }
+    </script>
+</body>
+</html>

@@ -326,6 +326,29 @@ a:hover {
     border-color: var(--color-text);
 }
 
+/* Copy buttons */
+.copy-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    margin-left: 6px;
+    color: var(--color-muted);
+    font-size: 0.8rem;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    transition: color 0.2s;
+}
+
+.copy-btn:hover {
+    color: var(--color-text);
+}
+
+.copy-btn svg {
+    display: block;
+}
+
 /* Footer */
 footer {
     max-width: var(--max-width);
