@@ -55,8 +55,27 @@
     <!-- ===== PAPERS ===== -->
             <section id="papers">
         <h2>Annotated Papers</h2>
+        <div class="filter-wrapper" style="display: flex; justify-content: flex-end; align-items: baseline; margin-bottom: 1rem;">
+            <label for="paper-filter" style="margin-right: 0.5rem; font-size: 15px; color: var(--color-muted); font-family: var(--font-heading); vertical-align: middle; line-height: 1;">Filter by:</label>
+            <select id="paper-filter">
+                <option value="all">All</option>
+                <option value="2025">2025</option>
+                <option value="2026">2026</option>
+                <option value="consciousness">Consciousness</option>
+            </select>
+        </div>
         <ul class="item-list">
-            <li>
+            <li data-category="2026">
+                <div>
+                    <a class="item-title" href="redirect.html?paper=pace-the-frontier-part2" target="_blank" rel="noopener">We Must Pace the Frontier, Part 2</a><button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
+    <svg width="14" height="14"><use href="#icon-copy"></use></svg>
+</button>
+                    <p class="read-date">Read: Dec 2026</p>
+                </div>
+            </li>
+
+
+            <li data-category="2026">
                 <div>
                     <a class="item-title" href="redirect.html?paper=pace-the-frontier" target="_blank" rel="noopener">We Must Pace the Frontier</a><button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
     <svg width="14" height="14"><use href="#icon-copy"></use></svg>
@@ -66,7 +85,7 @@
             </li>
 
 
-            <li>
+            <li data-category="2026">
                 <div>
                     <a class="item-title" href="redirect.html?paper=politics-cannot-be-simulated" target="_blank" rel="noopener">Politics Cannot be Simulated</a><button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
     <svg width="14" height="14"><use href="#icon-copy"></use></svg>
@@ -76,7 +95,7 @@
             </li>
 
 
-            <li>
+            <li data-category="2026">
                 <div>
                     <a class="item-title" href="redirect.html?paper=global-workspace-lm" target="_blank" rel="noopener">A global workspace in language models</a><button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
     <svg width="14" height="14"><use href="#icon-copy"></use></svg>
@@ -86,7 +105,7 @@
             </li>
 
 
-            <li>
+            <li data-category="2026">
                 <div>
                     <a class="item-title" href="redirect.html?paper=emotion-concepts-llm" target="_blank" rel="noopener">Emotion concepts in a large language model</a><button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
     <svg width="14" height="14"><use href="#icon-copy"></use></svg>
@@ -95,7 +114,7 @@
                 </div>
             </li>
 
-            <li>
+            <li data-category="consciousness">
                 <div>
                     <a class="item-title" href="redirect.html?paper=dimensions-animal-consciousness" target="_blank" rel="noopener">Dimensions of Animal Consciousness</a>
 <button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
@@ -104,7 +123,7 @@
 <p class="read-date">Read: Nov 2026</p>
                 </div>
             </li>
-            <li>
+            <li data-category="consciousness">
                 <div>
                     <a class="item-title" href="redirect.html?paper=evaluating-animal-consciousness" target="_blank" rel="noopener">Evaluating Animal Consciousness</a>
 <button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
@@ -113,7 +132,7 @@
 <p class="read-date">Read: Nov 2026</p>
                 </div>
             </li>
-            <li>
+            <li data-category="consciousness">
                 <div>
                     <a class="item-title" href="redirect.html?paper=conscious-ai-biological-naturalism" target="_blank" rel="noopener">Conscious artificial intelligence and biological naturalism</a>
 <button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
@@ -122,7 +141,7 @@
 <p class="read-date">Read: Oct 2026</p>
                 </div>
             </li>
-            <li>
+            <li data-category="2026">
                 <div>
                     <a class="item-title" href="redirect.html?paper=reliability-computer-use-agents" target="_blank" rel="noopener">On the Reliability of Computer Use Agents</a>
 <button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
@@ -131,7 +150,7 @@
 <p class="read-date">Read: Oct 2026</p>
                 </div>
             </li>
-            <li>
+            <li data-category="2026">
                 <div>
                     <a class="item-title" href="redirect.html?paper=for-profit-ai-safety" target="_blank" rel="noopener">The For-Profit AI Safety Landscape</a>
 <button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
@@ -140,7 +159,7 @@
 <p class="read-date">Read: Sep 2026</p>
                 </div>
             </li>
-            <li>
+            <li data-category="2026">
                 <div>
                     <a class="item-title" href="redirect.html?paper=assistant-axis" target="_blank" rel="noopener">The assistant axis: situating and stabilizing the character of large language models</a>
 <button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
@@ -149,7 +168,7 @@
 <p class="read-date">Read: Aug 2026</p>
                 </div>
             </li>
-            <li>
+            <li data-category="2025">
                 <div>
                     <a class="item-title" href="redirect.html?paper=bitter-lesson" target="_blank" rel="noopener">The Bitter Lesson</a>
 <button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
@@ -158,7 +177,7 @@
 <p class="read-date">Read: Aug 2025</p>
                 </div>
             </li>
-            <li>
+            <li data-category="2025">
                 <div>
                     <a class="item-title" href="redirect.html?paper=machines-loving-grace" target="_blank" rel="noopener">Machines of Loving Grace</a>
 <button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
@@ -167,7 +186,7 @@
 <p class="read-date">Read: July 2025</p>
                 </div>
             </li>
-            <li>
+            <li data-category="2025">
                 <div>
                     <a class="item-title" href="redirect.html?paper=no-fire-alarm-agi" target="_blank" rel="noopener">There's No Fire Alarm for Artificial General Intelligence</a>
 <button class="copy-btn" onclick="copyLink(this)" title="Copy link" style="margin-left: 6px; padding: 4px; border: none; background: none; cursor: pointer; color: var(--color-muted); font-size: 0.8rem; display: inline-flex; align-items: center; vertical-align: middle; transition: color 0.2s; border-radius: 3px;">
@@ -192,7 +211,6 @@
             const url = link.href;
             navigator.clipboard.writeText(url).then(() => {
                 const originalHTML = btn.innerHTML;
-                const originalBg = btn.style.backgroundColor;
                 btn.innerHTML = '<svg width="14" height="14"><use href="#icon-check"></use></svg>';
                 btn.style.color = '#888888';
                 btn.title = 'Copied!';
@@ -203,6 +221,20 @@
                 }, 1500);
             });
         }
+
+        const filter = document.getElementById('paper-filter');
+        const items = document.querySelectorAll('#papers .item-list li');
+
+        filter.addEventListener('change', () => {
+            const val = filter.value;
+            items.forEach(item => {
+                if (val === 'all' || item.dataset.category === val) {
+                    item.style.display = '';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
     </script>
 
 </body>
