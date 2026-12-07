@@ -40,8 +40,10 @@
 
         if (paperKey && paperMap[paperKey]) {
             document.title = decodeURIComponent(paperKey.replace(/-/g, ' '));
-            status.textContent = 'Opening PDF...';
-            window.location.href = paperMap[paperKey];
+            status.textContent = decodeURIComponent(paperKey.replace(/-/g, ' '));
+            setTimeout(() => {
+                window.location.href = paperMap[paperKey];
+            }, 200);
         } else {
             status.textContent = 'Invalid paper link.';
             status.style.color = 'var(--color-muted)';
