@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirecting...</title>
+    <title>Opening paper...</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <main style="max-width: 640px; margin: 0 auto; padding: 4rem 1.5rem;">
-        <h2>Redirecting...</h2>
+        <h2>Opening paper...</h2>
         <p id="redirect-status">Loading paper...</p>
     </main>
 
@@ -39,6 +39,7 @@
         const status = document.getElementById('redirect-status');
 
         if (paperKey && paperMap[paperKey]) {
+            document.title = decodeURIComponent(paperKey.replace(/-/g, ' '));
             status.textContent = 'Opening PDF...';
             window.location.href = paperMap[paperKey];
         } else {
